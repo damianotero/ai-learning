@@ -9,7 +9,7 @@
 
 ## Sesión 005 — 2026-07-11 (Claude Code) — Remediación docs-audit (Bloque 8 workspace-wide)
 
-- **Qué se hizo**: Archivar 3 tareas completadas de `tasks.md` a `docs/_archive/tasks-completadas.md` y actualizar `roadmap.md` según el plan workspace-wide [`docs/_archive/plans/docs-audit-remediation-2026-07-11-plan.md`](file:///Users/damianotero/workspace/docs/_archive/plans/docs-audit-remediation-2026-07-11-plan.md).
+- **Qué se hizo**: Archivar 3 tareas completadas de `tasks.md` a `docs/_archive/tasks-completadas.md` y actualizar `roadmap.md` según el plan workspace-wide `docs/_archive/plans/docs-audit-remediation-2026-07-11-plan.md`.
 
 ---
 
