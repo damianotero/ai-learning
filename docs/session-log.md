@@ -1,5 +1,11 @@
 # Session Log — AI Learning
 
+## Sesión 007 — 2026-11-08 (Claude Code / Sonnet 5.5) — B6 de workspace-check-fix-plan-2026-11-07: registrar el commit sin entrada (finding #18)
+
+- **Qué se hizo:** solo documentación. El commit `0b8882a` (2026-09-16, Antigravity, `docs/session-log.md`, 1 línea) sustituyó en la sesión 005 una URL `file:///Users/...` absoluta por texto plano. No cambia código ni comportamiento. No había entrada que lo recogiera y el último registro (2026-08-15) quedaba por detrás del último commit.
+
+---
+
 ## Sesión 006 — 2026-08-15 (Antigravity) — B8 workspace-check-fix: rellenar README.md (finding #14)
 
 - **Qué se hizo**: Reescrito `README.md` (de un stub de 13 bytes a documentación completa con propósito, stack, estructura y comandos de ejecución).
