@@ -1,9 +1,5 @@
 # AI Learning — Contexto del Proyecto
 
-Leer este archivo al inicio de cada sesión antes de hacer nada.
-
----
-
 ## Qué es este proyecto
 
 Scripts y ejercicios de Python para la formación de Damian como AI Engineer. Cada día de práctica es un archivo numerado (`day_NN.py`).
